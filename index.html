@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b13">
+  <meta name="description" content="Explore AETHER, an interactive digital universe of discoveries and hidden protocols.">
+  <title>AETHER — Beyond Ordinary</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#gateway" aria-label="AETHER home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 34H26l-6-11-6 11H3L20 3Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="m13 24 7-13 7 13M12 34h16" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span>AETHER</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#gateway" data-route="gateway">Gateway</a>
+        <a href="#discover" data-route="discover">Discover</a>
+        <a href="#vault" data-route="vault">Vault</a>
+        <a href="#command" data-route="command">Command</a>
+      </nav>
+      <button class="sound" id="sound" type="button" aria-pressed="false" aria-label="Enable interface sounds"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="sound-label">Sound off</span></button>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1"></main>
+  <footer class="site-footer shell"><span><b class="footer-mark">△</b> AETHER <span class="footer-divider">/</span> Interface v1.0</span><span class="footer-right"><i class="status-dot"></i> Local system online</span></footer>
+  <dialog id="detail" class="detail-dialog"><div id="detail-content"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
